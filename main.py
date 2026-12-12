@@ -9,6 +9,12 @@ the whole job.
 
 import os
 
+# The joke is built in three beats, each one worse for the router.
+# First the clock pins the crime to a single minute, 9:04.
+# Then the microwave next door starts shouting over the signal.
+# Next, twenty-three devices pile onto one small hallway box.
+# The router does not quit in anger; it simply faints on duty.
+# Ending on the blink keeps the last picture inside its own body.
 # 113 characters, inside the 200-character gate, one line.
 ENTRY = (
     "I didn't drop you; at 9:04 the neighbour's microwave screamed, "
